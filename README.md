@@ -5,7 +5,8 @@
 
 
 
-<p align =center><img width="734" height="500" alt="OG Anunoby dunk" src="https://github.com/user-attachments/assets/1aa6d820-9f25-4465-aac7-5467b25adc4f" />
+<p align =center><img width="1024" height="682" alt="GettyImages-2277020212-1024x683" src="https://github.com/user-attachments/assets/95948ac7-c71f-482c-b57e-9329493b478f" />
+
 
 
                    
