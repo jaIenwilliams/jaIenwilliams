@@ -5,7 +5,8 @@
 
 
 
-<p align =center><img width="1024" height="682" alt="GettyImages-2277020212-1024x683" src="https://github.com/user-attachments/assets/95948ac7-c71f-482c-b57e-9329493b478f" />
+<p align =center><img width="736" height="446" alt="jalen and jaylin williams" src="https://github.com/user-attachments/assets/775bee01-a16b-48f5-9701-78b79e0abb15" />
+
 
 
 
