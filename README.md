@@ -5,7 +5,8 @@
 
 
 
-<p align =center><img width="697" height="504" alt="ebb05e78-cbc5-4cd6-b049-5ca3a56dd059" src="https://github.com/user-attachments/assets/b7783644-d0fa-4178-ad1d-65d6e293945a" />
+<p align =center><img width="4096" height="2286" alt="Untitled4571_20261212191822" src="https://github.com/user-attachments/assets/a810c235-a076-43d7-bb04-5be03f6e38ef" />
+
 
 
 
